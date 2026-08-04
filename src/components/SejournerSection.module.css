@@ -1,0 +1,90 @@
+.section {
+  padding: 6rem 0;
+  background-color: var(--color-beige);
+  color: var(--color-navy);
+}
+
+.topContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+.textContent {
+  flex: 1;
+  max-width: 400px;
+}
+
+.title {
+  font-family: var(--font-playfair);
+  font-size: 3rem;
+  color: var(--color-gold);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  opacity: 0.8;
+}
+
+.btn {
+  border-color: var(--color-navy);
+  color: var(--color-navy);
+}
+
+.btn:hover {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.featuredImageWrapper {
+  flex: 2;
+  position: relative;
+  height: 500px;
+  width: 100%;
+}
+
+.image {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.suiteGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.suiteCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.suiteImageWrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 66%; /* 3:2 ratio */
+  margin-bottom: 1rem;
+}
+
+.suiteInfo {
+  text-align: center;
+}
+
+.suiteName {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+}
+
+.suitePrice {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}

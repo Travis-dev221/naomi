@@ -1,0 +1,211 @@
+.adminPage {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  color: #333;
+  font-family: var(--font-montserrat);
+}
+
+.header {
+  background-color: var(--color-navy);
+  color: var(--color-gold);
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.backLink {
+  color: var(--color-white);
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+.main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.toolbar {
+  margin-bottom: 2rem;
+}
+
+.btnPrimary {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.formContainer {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+}
+
+.formContainer h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  color: var(--color-navy);
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.clientToggle {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.newClientFields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btnSubmit {
+  background-color: var(--color-navy);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+
+.btnSubmit:hover {
+  background-color: #1a2a3a;
+}
+
+.tableContainer {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.paid {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.btnAction {
+  background: none;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btnAction:hover {
+  background: var(--color-gold);
+  color: white;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.tabBtn {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #666;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.3s;
+}
+
+.tabBtn:hover {
+  color: var(--color-navy);
+}
+
+.activeTab {
+  color: var(--color-navy);
+  border-bottom: 3px solid var(--color-gold);
+  background-color: rgba(0,0,0,0.02);
+}
+
+.loadingText {
+  padding: 2rem;
+  text-align: center;
+  font-style: italic;
+  color: #666;
+}
+

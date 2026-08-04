@@ -1,0 +1,65 @@
+.section {
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 300px);
+  gap: 0;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.imageWrapper:hover .image {
+  transform: scale(1.05);
+}
+
+/* 
+  Mockup shows:
+  - 1 large image on the left (2 cols, 2 rows)
+  - 1 top right image (2 cols, 1 row)
+  - 2 bottom right images (1 col, 1 row each)
+*/
+.item1 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.item2 {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.item3 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.item4 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+/* Fallback if we add a 5th, but the design only has 4 images in that block.
+Wait, let's look at the mockup:
+Actually, Section 6 has:
+Left: large vertical image (maybe span 1 col, 2 rows)
+Middle top: wide image
+Middle bottom: wide image
+Right: two images stacked
+It's a bit complex. Let's do a simple beautiful masonry or asymmetric grid.
+Let's stick to 4 items for this specific layout. */
+.item5 {
+  display: none;
+}

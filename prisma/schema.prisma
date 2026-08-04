@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Client {
+  id        String   @id @default(cuid())
+  name      String
+  email     String?
+  phone     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  invoices  Invoice[]
+}
+
+model Invoice {
+  id          String   @id @default(cuid())
+  invoiceNumber String   @unique
+  date        DateTime @default(now())
+  amount      Float
+  description String
+  status      String   @default("PENDING") // PENDING, PAID, CANCELLED
+  clientId    String
+  client      Client   @relation(fields: [clientId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Booking {
+  id          String   @id @default(cuid())
+  type        String   // "BOOKING" or "QUOTE"
+  clientName  String
+  clientEmail String
+  clientPhone String?
+  details     String   // e.g. dates, number of guests, type of suite/event
+  status      String   @default("PENDING") // PENDING, APPROVED, REJECTED
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

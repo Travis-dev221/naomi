@@ -1,0 +1,88 @@
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 0;
+  z-index: 50;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logoImage {
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.logoText {
+  font-family: var(--font-playfair);
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.languages {
+  display: flex;
+  gap: 1rem;
+}
+
+.langBtn {
+  background: none;
+  border: none;
+  color: var(--color-white);
+  font-family: var(--font-montserrat);
+  font-size: 0.85rem;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  text-transform: uppercase;
+}
+
+.langBtn:hover {
+  opacity: 1;
+}
+
+.langBtn.active {
+  opacity: 1;
+  font-weight: 600;
+}
+
+.menuBtn {
+  background: none;
+  border: none;
+  color: var(--color-white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.3s ease;
+}
+
+.menuBtn:hover {
+  color: var(--color-gold);
+}
